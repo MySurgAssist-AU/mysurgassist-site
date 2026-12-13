@@ -52,7 +52,7 @@ PAGES = {
     },
     "resources/index.html": {
         "title": "Surgical Assistant Resources and Guides | MySurgAssist",
-        "desc": "Guides for surgical assistants: how to submit billing, how and when you get paid, and the MySurgAssist loyalty programme.",
+        "desc": "Guides and short videos for surgical assistants: how to submit billing, how and when you get paid, and every way an assist gets billed, from No Gap to WorkCover.",
     },
     "resources/submitting-billing/index.html": {
         "title": "How to Submit Surgical Assistant Billing | MySurgAssist",
@@ -178,6 +178,26 @@ FAQ_PAT = re.compile(
 )
 
 
+# Billing Explained video pages, from tools/videos.json (built by tools/videos.py)
+VIDEO_LIST = json.loads((ROOT / "tools/videos.json").read_text(encoding="utf-8"))
+VIDEO_PAGES = {}
+for _v in VIDEO_LIST:
+    _rel = f"resources/billing-explained/{_v['slug']}/index.html"
+    PAGES[_rel] = {"title": f"{_v['title']}: Surgical Assistant Billing Explained | MySurgAssist", "desc": _v["desc"]}
+    _m, _s = _v["len"].split(":")
+    VIDEO_PAGES[_rel] = {
+        "@type": "VideoObject",
+        "name": _v["title"],
+        "description": _v["desc"],
+        "thumbnailUrl": f"{SITE}/assets/videos/{_v['slug']}.jpg",
+        "contentUrl": f"{SITE}/assets/videos/{_v['slug']}.mp4",
+        "uploadDate": "2026-12-13",
+        "duration": f"PT{int(_m)}M{int(_s)}S",
+        "inLanguage": "en-AU",
+        "publisher": {"@id": ORG_ID},
+    }
+
+
 def text(s: str) -> str:
     s = re.sub(r"<[^>]+>", "", s)
     s = html.unescape(s)
@@ -253,6 +273,8 @@ def process(rel: str, meta: dict) -> None:
         "inLanguage": "en-AU",
     })
     graph.extend(SERVICES.get(rel, []))
+    if rel in VIDEO_PAGES:
+        graph.append(VIDEO_PAGES[rel])
     faq = faq_schema(h, url)
     if faq:
         graph.append(faq)
@@ -276,6 +298,7 @@ def process(rel: str, meta: dict) -> None:
 def sitemap() -> None:
     urls = ["/", "/assistants/", "/surgeons/", "/billing/", "/patients/", "/team/", "/network/",
             "/resources/", "/resources/submitting-billing/", "/resources/how-you-get-paid/", "/privacy-policy/"]
+    urls += [f"/resources/billing-explained/{v['slug']}/" for v in VIDEO_LIST]
     prio = {"/": "1.0", "/billing/": "0.9", "/assistants/": "0.9", "/surgeons/": "0.9"}
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

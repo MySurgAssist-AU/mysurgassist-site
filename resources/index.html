@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Surgical Assistant Resources and Guides | MySurgAssist</title>
-<meta name="description" content="Guides for surgical assistants: how to submit billing, how and when you get paid, and the MySurgAssist loyalty programme.">
+<meta name="description" content="Guides and short videos for surgical assistants: how to submit billing, how and when you get paid, and every way an assist gets billed, from No Gap to WorkCover.">
 <link rel="canonical" href="https://www.mysurgassist.com.au/resources/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
 <meta property="og:site_name" content="MySurgAssist">
 <meta property="og:title" content="Surgical Assistant Resources and Guides | MySurgAssist">
-<meta property="og:description" content="Guides for surgical assistants: how to submit billing, how and when you get paid, and the MySurgAssist loyalty programme.">
+<meta property="og:description" content="Guides and short videos for surgical assistants: how to submit billing, how and when you get paid, and every way an assist gets billed, from No Gap to WorkCover.">
 <meta property="og:url" content="https://www.mysurgassist.com.au/resources/">
 <meta property="og:image" content="https://www.mysurgassist.com.au/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Surgical Assistant Resources and Guides | MySurgAssist">
-<meta name="twitter:description" content="Guides for surgical assistants: how to submit billing, how and when you get paid, and the MySurgAssist loyalty programme.">
+<meta name="twitter:description" content="Guides and short videos for surgical assistants: how to submit billing, how and when you get paid, and every way an assist gets billed, from No Gap to WorkCover.">
 <meta name="twitter:image" content="https://www.mysurgassist.com.au/assets/og.png">
 <meta name="theme-color" content="#08080b">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -155,7 +155,36 @@ body.menu-open{overflow:hidden}
 @keyframes numDrift{from{transform:translate(-52%,-48%) rotate(-3deg)}to{transform:translate(-48%,-52%) rotate(3deg)}}
 @media (prefers-reduced-motion: reduce){.stat{opacity:1;transform:none}.stat .rule{transform:none}.stat.on .big::after{animation:none}.numspill{animation:none}}
 
+/* billing-explained */
+.vrow{box-sizing:border-box;width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) 64px;gap:20px;align-items:center;min-height:40px;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.09);color:#ffffff}
+.vrow .vn{font-size:10.5px;color:rgba(255,255,255,0.45)}
+.vrow .vt{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1.4px;line-height:1;color:rgba(255,255,255,0.62)}
+.vrow .vl{font-size:10.5px;text-align:right;color:rgba(255,255,255,0.5)}
+.vrow:hover .vt{color:#5bb8f5}
+.vrow.on .vn{color:#5bb8f5}.vrow.on .vt{color:#ffffff}
+.bx-player{position:relative;display:block;width:405px;height:720px;border-radius:6px;overflow:hidden;border:1px solid rgba(255,255,255,0.12);background:#0a0b16}
+.bx-player img{display:block;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:84%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;border:1px solid rgba(255,255,255,0.7);background:rgba(8,8,11,0.35);display:flex;align-items:center;justify-content:center}
+.bx-player:hover .play{border-color:#5bb8f5}
+.vplayer video{display:block;width:405px;height:720px;border-radius:6px;border:1px solid rgba(255,255,255,0.12);background:#0a0b16}
+.vscript p{margin:0 0 18px 0;font-size:16px;line-height:1.8;color:rgba(255,255,255,0.78)}
+.vnav a{display:flex;flex-direction:column;gap:8px;max-width:520px}
+.vnav .vnt{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:1.4px;line-height:1;color:#ffffff}
+.vnav a:hover .vnt{color:#5bb8f5}
+/* /billing-explained */
 @media (max-width: 767px){
+/* billing-explained */
+.bx > .bx-player{order:-1;align-self:center;width:250px !important;height:444px !important}
+.play{width:60px;height:60px;margin:-30px 0 0 -30px}
+.vrow{grid-template-columns:52px minmax(0,1fr) 44px;gap:10px;min-height:44px;padding:8px 0}
+.vrow .vt{font-size:20px;letter-spacing:1.2px;line-height:1.05}
+.bx-title{font-size:36px !important}
+.vgrid > .vplayer{order:-1;position:static !important;width:100% !important;display:flex;justify-content:center}
+.vplayer video{width:300px;height:533px}
+.vnav{flex-direction:column !important;gap:22px !important}
+.vnav a{align-items:flex-start !important;text-align:left !important}
+.vnav .vnt{font-size:22px}
+/* /billing-explained */
 .page{width:390px !important}
 .page > section, .page > footer{width:390px !important;height:auto !important;min-height:0 !important;padding:56px 20px !important;display:flex !important;flex-direction:column !important;gap:22px !important;align-items:stretch !important;justify-content:flex-start !important}
 .page > section > div, .page > footer > div{width:auto !important;max-width:100% !important;min-width:0 !important}
@@ -301,7 +330,7 @@ div[style*="grid-template-columns: 1fr 1fr; gap: 14px 32px"]{display:grid !impor
 "@id": "https://www.mysurgassist.com.au/resources/#webpage",
 "url": "https://www.mysurgassist.com.au/resources/",
 "name": "Surgical Assistant Resources and Guides | MySurgAssist",
-"description": "Guides for surgical assistants: how to submit billing, how and when you get paid, and the MySurgAssist loyalty programme.",
+"description": "Guides and short videos for surgical assistants: how to submit billing, how and when you get paid, and every way an assist gets billed, from No Gap to WorkCover.",
 "isPartOf": {
 "@id": "https://www.mysurgassist.com.au/#website"
 },
@@ -337,6 +366,40 @@ div[style*="grid-template-columns: 1fr 1fr; gap: 14px 32px"]{display:grid !impor
 <a href="/resources/submitting-billing/" style="display: grid; grid-template-columns: 200px 380px minmax(0, 1fr) 170px; gap: 32px; align-items: center; padding: 30px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #ffffff;"><div class="micro" style="color: rgba(255,255,255,0.55);">[ 01 &middot; Billing ]</div><div style="font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 1.6px; line-height: 1; color: #ffffff;">Submitting Billing</div><p style="margin: 0; font-size: 14.5px; line-height: 1.7; color: rgba(255,255,255,0.72);">What to collect in theatre on the day, where to find it, and the three things that matter most. Then send it and we do the rest.</p><div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;"><div class="chip">Assistants</div><div class="micro" style="font-size: 10px; color: rgba(255,255,255,0.6);">Read the guide &rarr;</div></div></a><a href="/resources/how-you-get-paid/" style="display: grid; grid-template-columns: 200px 380px minmax(0, 1fr) 170px; gap: 32px; align-items: center; padding: 30px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #ffffff;"><div class="micro" style="color: rgba(255,255,255,0.55);">[ 02 &middot; Payment ]</div><div style="font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 1.6px; line-height: 1; color: #ffffff;">How You Get Paid</div><p style="margin: 0; font-size: 14.5px; line-height: 1.7; color: rgba(255,255,255,0.72);">The fortnightly cycle from cut off to pay run, the two dates a month to remember, and why a pay run does not match a list.</p><div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;"><div class="chip">Assistants</div><div class="micro" style="font-size: 10px; color: rgba(255,255,255,0.6);">Read the guide &rarr;</div></div></a><a href="/assistants/#loyalty" style="display: grid; grid-template-columns: 200px 380px minmax(0, 1fr) 170px; gap: 32px; align-items: center; padding: 30px 0; border-bottom: 1px solid rgba(255,255,255,0.1); color: #ffffff;"><div class="micro" style="color: rgba(255,255,255,0.55);">[ 03 &middot; Loyalty ]</div><div style="font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 1.6px; line-height: 1; color: #ffffff;">The Loyalty Program</div><p style="margin: 0; font-size: 14.5px; line-height: 1.7; color: rgba(255,255,255,0.72);">Gold, Silver, Bronze and Blue. What each tier gives you and how to get there. It lives on the Assistants page.</p><div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;"><div class="chip">Assistants</div><div class="micro" style="font-size: 10px; color: rgba(255,255,255,0.6);">See the tiers &rarr;</div></div></a>
 </div>
 </section>
+<!-- billing-explained -->
+<section id="billing-explained" style="width: 1440px; box-sizing: border-box; flex-shrink: 0; padding: 96px 48px; background: linear-gradient(180deg, #08080b 0%, #0a0c1c 55%, #08080b 100%); display: flex; flex-direction: column; gap: 48px; border-top: 1px solid rgba(255,255,255,0.08);">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 900px;"><div class="micro" style="color: rgba(255,255,255,0.55);">[ Billing Explained ]</div><h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 42px; line-height: 1.12; letter-spacing: -0.3px; color: #ffffff;">15 short videos. <em style="font-style: italic;">The ins and outs of surgical assistant billing.</em></h2></div>
+<div class="bx" style="display: grid; grid-template-columns: minmax(0, 1fr) 405px; gap: 72px; align-items: start;">
+<div style="display: flex; flex-direction: column; gap: 36px;">
+<div style="display: flex; flex-direction: column; gap: 14px;">
+<div class="micro" id="bx-n" style="color: rgba(255,255,255,0.55);">[ 01 of 15 ]</div>
+<div class="bx-title" id="bx-t" style="font-family: 'Bebas Neue', sans-serif; font-size: 44px; letter-spacing: 1.8px; line-height: 1; color: #ffffff;">Every Way an Assist Gets Billed</div>
+<p id="bx-d" style="margin: 0; font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.74);">The overview: every billing type, from No Gap to WorkCover and CTP, in one place.</p>
+<a id="bx-link" href="/resources/billing-explained/overview/" class="micro" style="align-self: flex-start; font-size: 10.5px; color: #ffffff; padding-bottom: 3px; border-bottom: 1px solid rgba(255,255,255,0.5);">Watch and read the script &rarr;</a>
+</div>
+<div style="display: flex; flex-direction: column; border-top: 1px solid rgba(255,255,255,0.14);"><a class="vrow on" href="/resources/billing-explained/overview/" data-i="0"><span class="micro vn">[ 01 ]</span><span class="vt">Every Way an Assist Gets Billed</span><span class="micro vl">1:25</span></a><a class="vrow" href="/resources/billing-explained/item-numbers/" data-i="1"><span class="micro vn">[ 02 ]</span><span class="vt">Item Numbers</span><span class="micro vl">1:22</span></a><a class="vrow" href="/resources/billing-explained/mbs-vs-ama/" data-i="2"><span class="micro vn">[ 03 ]</span><span class="vt">MBS vs AMA</span><span class="micro vl">1:30</span></a><a class="vrow" href="/resources/billing-explained/no-gap/" data-i="3"><span class="micro vn">[ 04 ]</span><span class="vt">No Gap</span><span class="micro vl">1:28</span></a><a class="vrow" href="/resources/billing-explained/known-gap/" data-i="4"><span class="micro vn">[ 05 ]</span><span class="vt">Known Gap</span><span class="micro vl">1:06</span></a><a class="vrow" href="/resources/billing-explained/gap/" data-i="5"><span class="micro vn">[ 06 ]</span><span class="vt">Gap Billing</span><span class="micro vl">1:23</span></a><a class="vrow" href="/resources/billing-explained/workcover-ctp/" data-i="6"><span class="micro vn">[ 07 ]</span><span class="vt">WorkCover and CTP</span><span class="micro vl">1:52</span></a><a class="vrow" href="/resources/billing-explained/multiple-operation/" data-i="7"><span class="micro vn">[ 08 ]</span><span class="vt">Multiple Operation Rule</span><span class="micro vl">2:03</span></a><a class="vrow" href="/resources/billing-explained/assistable/" data-i="8"><span class="micro vn">[ 09 ]</span><span class="vt">Is It Assistable?</span><span class="micro vl">1:20</span></a><a class="vrow" href="/resources/billing-explained/why-20/" data-i="9"><span class="micro vn">[ 10 ]</span><span class="vt">Why 20%</span><span class="micro vl">1:16</span></a><a class="vrow" href="/resources/billing-explained/self-funded/" data-i="10"><span class="micro vn">[ 11 ]</span><span class="vt">Self Funded</span><span class="micro vl">0:54</span></a><a class="vrow" href="/resources/billing-explained/precollection/" data-i="11"><span class="micro vn">[ 12 ]</span><span class="vt">Precollection</span><span class="micro vl">0:39</span></a><a class="vrow" href="/resources/billing-explained/bulk-billing/" data-i="12"><span class="micro vn">[ 13 ]</span><span class="vt">Bulk Billing</span><span class="micro vl">0:37</span></a><a class="vrow" href="/resources/billing-explained/hourly-rates/" data-i="13"><span class="micro vn">[ 14 ]</span><span class="vt">Hourly Rates</span><span class="micro vl">1:04</span></a><a class="vrow" href="/resources/billing-explained/public-private/" data-i="14"><span class="micro vn">[ 15 ]</span><span class="vt">Public in Private</span><span class="micro vl">1:01</span></a></div>
+</div>
+<a class="bx-player" id="bx-player" href="/resources/billing-explained/overview/" aria-label="Watch Every Way an Assist Gets Billed"><img id="bx-img" src="/assets/videos/overview.jpg" alt="" width="405" height="720" loading="lazy"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span class="micro" id="bx-len" style="position: absolute; right: 14px; bottom: 14px; font-size: 10.5px; color: rgba(255,255,255,0.85);">[ 1:25 ]</span></a>
+</div>
+</section>
+<script>
+(function(){
+  var V=[{"t": "Every Way an Assist Gets Billed", "d": "The overview: every billing type, from No Gap to WorkCover and CTP, in one place.", "len": "1:25", "u": "/resources/billing-explained/overview/", "img": "/assets/videos/overview.jpg"}, {"t": "Item Numbers", "d": "51300 and 51303, the specialty items for caesareans and cataracts, and their nurse practitioner equivalents.", "len": "1:22", "u": "/resources/billing-explained/item-numbers/", "img": "/assets/videos/item-numbers.jpg"}, {"t": "MBS vs AMA", "d": "The two fee schedules, how the codes line up, and why it matters for your income.", "len": "1:30", "u": "/resources/billing-explained/mbs-vs-ama/", "img": "/assets/videos/mbs-vs-ama.jpg"}, {"t": "No Gap", "d": "What each fund pays you, and why it varies by fund and by state.", "len": "1:28", "u": "/resources/billing-explained/no-gap/", "img": "/assets/videos/no-gap.jpg"}, {"t": "Known Gap", "d": "The capped gap, the common assistant price, and how the rest of the fee is billed to the fund.", "len": "1:06", "u": "/resources/billing-explained/known-gap/", "img": "/assets/videos/known-gap.jpg"}, {"t": "Gap Billing", "d": "Charging any fee the patient has consented to, why 20% is not a given, and making sure your receipt lets them claim the rebate.", "len": "1:23", "u": "/resources/billing-explained/gap/", "img": "/assets/videos/gap.jpg"}, {"t": "WorkCover and CTP", "d": "How fees differ across NSW, Victoria and Queensland, the MZ900 minimum, and why the approval letter matters.", "len": "1:52", "u": "/resources/billing-explained/workcover-ctp/", "img": "/assets/videos/workcover-ctp.jpg"}, {"t": "Multiple Operation Rule", "d": "The MBS depreciating schedule, the more generous AMA orthopaedic rule, bilateral items, and why a second surgeon resets it to 100%.", "len": "2:03", "u": "/resources/billing-explained/multiple-operation/", "img": "/assets/videos/multiple-operation.jpg"}, {"t": "Is It Assistable?", "d": "Which item numbers attract an assist fee, how to check in the MBS app, and charging when there isn't one.", "len": "1:20", "u": "/resources/billing-explained/assistable/", "img": "/assets/videos/assistable.jpg"}, {"t": "Why 20%", "d": "Where the 20% assistant fee comes from, why it isn't the law, and why plastics and cosmetics often differ.", "len": "1:16", "u": "/resources/billing-explained/why-20/", "img": "/assets/videos/why-20.jpg"}, {"t": "Self Funded", "d": "When the patient pays privately, how the Medicare rebate is claimed, and getting consent before the day.", "len": "0:54", "u": "/resources/billing-explained/self-funded/", "img": "/assets/videos/self-funded.jpg"}, {"t": "Precollection", "d": "When the rooms collect your fee before surgery, and why transparency matters when your provider number is on the receipt.", "len": "0:39", "u": "/resources/billing-explained/precollection/", "img": "/assets/videos/precollection.jpg"}, {"t": "Bulk Billing", "d": "Medicare at 75% of the MBS fee, and why it is rarely viable on its own.", "len": "0:37", "u": "/resources/billing-explained/bulk-billing/", "img": "/assets/videos/bulk-billing.jpg"}, {"t": "Hourly Rates", "d": "Which hours get paid, who gets invoiced, predicted versus actual time, item numbers on top, and the top up structure.", "len": "1:04", "u": "/resources/billing-explained/hourly-rates/", "img": "/assets/videos/hourly-rates.jpg"}, {"t": "Public in Private", "d": "Surgery Connect and similar programs: no cost to the patient, invoicing the hospital, typical rates, and the paperwork first.", "len": "1:01", "u": "/resources/billing-explained/public-private/", "img": "/assets/videos/public-private.jpg"}];
+  var rows=document.querySelectorAll('#billing-explained .vrow');
+  function $(id){return document.getElementById(id);}
+  rows.forEach(function(r){r.addEventListener('click',function(ev){
+    if(window.innerWidth<768) return;
+    ev.preventDefault();
+    var i=+r.getAttribute('data-i'),v=V[i];
+    rows.forEach(function(x){x.classList.toggle('on',x===r);});
+    $('bx-n').textContent='[ '+String(i+1).padStart(2,'0')+' of 15 ]';
+    $('bx-t').textContent=v.t;$('bx-d').textContent=v.d;
+    $('bx-link').href=v.u;$('bx-player').href=v.u;$('bx-player').setAttribute('aria-label','Watch '+v.t);
+    $('bx-img').src=v.img;$('bx-len').textContent='[ '+v.len+' ]';
+  });});
+})();
+</script>
+<!-- /billing-explained -->
 <section style="width: 1440px; min-height: 440px; box-sizing: border-box; flex-shrink: 0; padding: 96px 48px; background: linear-gradient(180deg, #0b1533 0%, #0a1a3d 45%, #0c2149 100%); display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 96px; align-items: center;">
 <div style="display: flex; flex-direction: column; gap: 18px;"><div class="micro" style="color: rgba(255,255,255,0.55);">[ Not An Assistant? ]</div><h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 48px; line-height: 1.05; letter-spacing: -0.4px; color: #ffffff;">Patients have <em style="font-style: italic;">their own page.</em></h2><p style="margin: 0; max-width: 560px; font-size: 15px; line-height: 1.7; color: rgba(255,255,255,0.75);">If you have received an account for a surgical assistant, everything you need is on the Patients page: what you will pay, how to pay it, and who to contact.</p></div>
 <div style="display: flex; justify-content: flex-end;"><a href="/patients/" class="btn" style="min-width: 0;">FOR PATIENTS</a></div>

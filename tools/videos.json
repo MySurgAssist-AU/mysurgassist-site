@@ -1,0 +1,181 @@
+[
+ {
+  "slug": "overview",
+  "title": "Every Way an Assist Gets Billed",
+  "desc": "The overview: every billing type, from No Gap to WorkCover and CTP, in one place.",
+  "len": "1:25",
+  "script": [
+   "Every list you assist on gets paid one way or another, and there are a lot of ways. Here's the quick version. Each one gets its own video after this. No Gap. The list is billed at the patient's health fund schedule. Medicare and the fund cover the whole fee, and there's no out-of-pocket for the patient.",
+   "Known Gap. The same fund scheme, plus a capped gap from the patient. With most funds, it's capped at $500 per doctor, and agreed before surgery. Gap. The patient pays your full fee up front, then claims their own rebate from Medicare and their fund, if they have one.",
+   "The most common version is the AMA rate. Self funded. The patient isn't using insurance, and pays privately. Precollection. The rooms collect your fee from the patient before the day. Hourly rate. Your fee is worked out by the hour. Sometimes that sets the patient's gap, and sometimes the practice pays it directly.",
+   "WorkCover and CTP. Billed to the insurer. It varies from state to state, but it's usually based on AMA rates. There are endless variations. And even when a surgeon has a set way of billing, it can change from list to list, depending on the patients and the cases.",
+   "So if you're not sure how a list is billed, ask. If that's an awkward conversation, we're always happy to have it for you."
+  ]
+ },
+ {
+  "slug": "item-numbers",
+  "title": "Item Numbers",
+  "desc": "51300 and 51303, the specialty items for caesareans and cataracts, and their nurse practitioner equivalents.",
+  "len": "1:22",
+  "script": [
+   "Here's a run through of your assist item numbers. The two you'll see most are 51300 and 51303. Nurse practitioners have their own equivalents, 93718 and 93719. Let's start with 51303. Think of it less as a number and more as a formula. It takes the surgeon's fee and divides it by five.",
+   "That's your 20%. 51300 is different. It's a flat fee, fixed at $103.25. It applies when the surgeon's fee is below a certain value, to ensure a minimum fee. That value is currently $668.25, but it changes every year. Then there are the specialty items.",
+   "Caesareans have three. 51306 has its own fixed fee, while 51309 and 51312 use the same 20% formula. Cataracts have two, 51315 and 51318, and both have their own fixed fees. The caesarean and cataract items have nurse practitioner equivalents too, from 93720 to 93724.",
+   "Not sure which one to use? Leave it to us."
+  ]
+ },
+ {
+  "slug": "mbs-vs-ama",
+  "title": "MBS vs AMA",
+  "desc": "The two fee schedules, how the codes line up, and why it matters for your income.",
+  "len": "1:30",
+  "script": [
+   "MBS and AMA rates get talked about all the time. But what actually are they, and what's the difference? The government assigns a rate to every medical and surgical procedure, using item numbers. It's called the Medicare Benefits Schedule, or MBS. It's public, and the MBS Search app is the best place to look it up.",
+   "The Australian Medical Association, run by doctors, sets its own dollar value for each item. That's the AMA rate, and it isn't public. As you can imagine, doctors value their work a little more than the government does, so AMA rates sit around two to three times the MBS.",
+   "In fairness, the AMA list is built to keep up with inflation and the cost of running a practice. The MBS, infamously, hasn't. The AMA list has its own codes. Your assist fee, for example, is MZ900. And a total knee replacement, 49518, is MW075. They're basically interchangeable, so you can still talk AMA rates using MBS item numbers.",
+   "You'll just see them written both ways. Surgeons who charge a full gap usually bill the AMA rate, or a percentage of it. So know which schedule your surgeon uses. It could mean two to three times the income for the same list. If you're not sure, we can find out for you.",
+   "MySurgAssist also handles AMA rate billing."
+  ]
+ },
+ {
+  "slug": "no-gap",
+  "title": "No Gap",
+  "desc": "What each fund pays you, and why it varies by fund and by state.",
+  "len": "1:28",
+  "script": [
+   "No Gap. Does it mean no out-of-pocket for the patient? Yes. Does it mean no confusion? Well... you tell me. Here's how it works. Every fund pays its own \"No Gap rate\", as a percentage of the MBS rate. On top of that, some funds pay different rates in different states.",
+   "In New South Wales, Medibank and ahm pay the most, at about 151%. nib pays the least, at 125%. Bupa, HCF and AHSA sit in between. Then there's the state. AHSA pays about 147% in Victoria, but only about 132% in Western Australia. So what does that mean for you?",
+   "Let's use a knee replacement as an example. The MBS fee for the assistant is about $300. In Sydney, if the patient is insured by Medibank, you're paid about $80 more than if they're insured by nib. Same surgeon, same knee, different fund. Now cross the border. The same fund, insuring the same patient, for the same operation, pays you about $50 more in Melbourne than in Perth.",
+   "And No Gap claims have to go through ECLIPSE, so you'll need practice software or a billing company. Invoice the wrong amount, and your claim gets rejected. Got a headache yet? Just send your billing to MySurgAssist."
+  ]
+ },
+ {
+  "slug": "known-gap",
+  "title": "Known Gap",
+  "desc": "The capped gap, the common assistant price, and how the rest of the fee is billed to the fund.",
+  "len": "1:06",
+  "script": [
+   "Known gap. What is it, and what does it mean for you? A known gap is an out-of-pocket fee the patient pays, on top of what's billed to their health fund. It's usually capped at $500 per doctor, per episode of care. When a surgeon charges a $500 known gap, their financial consent will usually say 20% for the assistant.",
+   "So the most common known gap for the assistant is $100. But that's not hard and fast. There may be other arrangements in place, so always check first. So what does the fund pay on the rest? For most funds, it's still the no gap rate. The exceptions are HCF and Bupa.",
+   "If the patient is charged a known gap, they pay around 2 to 3% less on the fund invoice. The rest of your fee is still billed to the fund through Eclipse. And the fund may pay on a different timeline to the patient. So your two accounts can arrive at completely different times.",
+   "Not sure what's been consented? MySurgAssist can find out for you."
+  ]
+ },
+ {
+  "slug": "gap",
+  "title": "Gap Billing",
+  "desc": "Charging any fee the patient has consented to, why 20% is not a given, and making sure your receipt lets them claim the rebate.",
+  "len": "1:23",
+  "script": [
+   "Gap billing. The terminology can be a bit confusing on this one. A gap payment, also called a full fee or fixed fee, is when the patient is charged the entire amount for their surgery. It can be any amount, as long as financial consent was obtained. The most common schedule for it is AMA rates, set by the Australian Medical Association.",
+   "But you may come across 80% of AMA, 120% of AMA, or numbers that may well have been picked out of a hat. For the assistant, the key is not to presume you're entitled to 20% of the surgeon's fee. Charge whatever the patient has consented to. Because it's a direct financial agreement between you and the patient, you're not bound by any health fund agreement, like the $500 known gap cap.",
+   "The patient pays you, then claims their rebate from Medicare and their health fund themselves. The only thing is to make sure your receipt has enough information for them to make that claim. And because these accounts are invoiced to patients, they come with all the usual risks.",
+   "Bad debt, slow payment, or a refusal to pay. Don't know what the patient has consented to? Not sure if you're charging the right rate? Unsure how to receipt your services? MySurgAssist has it all handled for you."
+  ]
+ },
+ {
+  "slug": "workcover-ctp",
+  "title": "WorkCover and CTP",
+  "desc": "How fees differ across NSW, Victoria and Queensland, the MZ900 minimum, and why the approval letter matters.",
+  "len": "1:52",
+  "script": [
+   "WorkCover and compulsory third party, or CTP, are government insurance schemes that cover treatment for anyone injured at work or in a motor vehicle accident. They're entirely separate from Medicare and the health funds. And traditionally, at least, their fee schedules were set to encourage top level care from consultant surgeons, who would effectively manage them as private patients.",
+   "In New South Wales, WorkCover caps fees at AMA rates. The same rules apply about which item numbers are assistable. However, the MZ900 does carry a minimum fee for the surgical assistant, which is nice. It changes every year, and from 1 November 2026, it's $330.",
+   "It's based on the date of service, not the date of injury. For CTP in New South Wales, there are a number of different insurers, and they generally all pay at AMA rates. In Victoria, it's a different story. The TAC pays about 70% of the AMA equivalent, and WorkSafe Victoria about 85 to 90%.",
+   "In Queensland, WorkCover has its own fee table, with a flat 20% assist fee, and it sits just under AMA rates. Queensland CTP rates vary per insurer. And each scheme has its own approach to multiple operations as well. So things can get complicated. For example, when a Victorian car crashes in New South Wales, or a patient injured in New South Wales is treated in Victoria.",
+   "When it comes to billing these schemes, it's always a good idea to get the approval letter. Occasionally, a surgeon will have a separate fee approved, and the assistant is entitled to charge 20% of that fee. At the end of the day, MySurgAssist sorts all of that out for you."
+  ]
+ },
+ {
+  "slug": "multiple-operation",
+  "title": "Multiple Operation Rule",
+  "desc": "The MBS depreciating schedule, the more generous AMA orthopaedic rule, bilateral items, and why a second surgeon resets it to 100%.",
+  "len": "2:03",
+  "script": [
+   "Assisting on a case with more than one item number? Has the actual fee fallen well short of your estimate? You may not be aware of the MBS multiple operation rule. When more than one procedure is done in the same operation, they're not all paid in full. They're paid out on a depreciating schedule.",
+   "On the MBS, the item with the highest fee is paid at 100%. The next highest at 50%, and every other item at 25%. Orthopaedics is different. Under the AMA schedule, the orthopaedic rule is more generous. The first item is paid in full, and every item after that at 75%.",
+   "Fractures and dislocations that need an operation are paid at 100% each. But that only applies when the AMA schedule is being used, not to no gap invoices. You do hear some interesting stories, though, about procedures being done under separate anaesthetics for financial reasons.",
+   "That's why some item numbers exist for bilateral procedures. Take a bilateral knee replacement. Being paid half as much to do the second knee would make it a hard sell, so items like 49519 exist to counter that. It's paid more like 1.8 knees. Similarly, 45523 is a bilateral breast reduction.",
+   "But if a second surgeon is involved, and you assist them too, the schedule starts at 100% again. It's a separate assist invoice, against that surgeon's item numbers. For example, if one surgeon performs a therapeutic mammaplasty, 31514, on one side, and another performs a symmetrising reduction, 45520, on the other, two separate assist invoices can be raised.",
+   "Similarly, the co-surgeon item 46090 in bilateral DIEP reconstruction can be charged on its own assist invoice, at 100% of the MBS fee. Not sure how your list adds up? MySurgAssist does the maths for you."
+  ]
+ },
+ {
+  "slug": "assistable",
+  "title": "Is It Assistable?",
+  "desc": "Which item numbers attract an assist fee, how to check in the MBS app, and charging when there isn't one.",
+  "len": "1:20",
+  "script": [
+   "Is there an assist fee for every operation? Unfortunately not. Not anymore. In 1985, any operation over $134 attracted an assist fee. Which is almost as remarkable as an operation that only costs $134. Then in 1997, more than 40 item numbers had their assist fee taken away.",
+   "Today, only items with Assist in brackets in their description attract an assist fee. You can check any item in the MBS Search app. This matters, because part of an operation may not attract an assist fee. A lesion excision doesn't, for example, but a skin graft in the same operation does.",
+   "Procedural work like cystoscopies, colonoscopies and gastroscopies is almost a given. But watch out for basic lesion excisions, scar revisions, and even bigger operations like most rhinoplasties. That doesn't mean you can't charge for assisting. You can, as long as the patient has given informed financial consent.",
+   "Just be aware that some practices expect you won't need to be there, or that the rest of the list pays for the day. So make sure you clarify beforehand. Not sure which item numbers attract a fee? MySurgAssist can do all of that for you."
+  ]
+ },
+ {
+  "slug": "why-20",
+  "title": "Why 20%",
+  "desc": "Where the 20% assistant fee comes from, why it isn't the law, and why plastics and cosmetics often differ.",
+  "len": "1:16",
+  "script": [
+   "Why is the assist fee 20% of the surgeon's fee? Here's where it comes from. Historically, it always has been. Since at least 1985, 20% has been the fee Medicare set for the assistant on the MBS. But is it the law? Not exactly. It's what Medicare agrees to pay, and effectively what the funds pay to as well.",
+   "And any out-of-pocket fee charged to the patient needs informed financial consent. When a surgeon charges above the MBS, you'll usually find they consent the patient for a 20% assist fee too. You'll see this a lot in orthopaedics. It starts to fall apart in plastics and cosmetics.",
+   "Plastic surgeons may well charge fees well above any schedule, and with the price tags that come with a free market, 20% is rarely a reasonable expectation. So don't expect it, and be prepared for an alternate fee arrangement. So before a list, ask yourself: have your patients been consented for your fee?",
+   "It can be the difference between getting paid and not getting paid at all. Not sure? MySurgAssist can find out for you, and can even provide pre-operative informed financial consent when it's needed."
+  ]
+ },
+ {
+  "slug": "self-funded",
+  "title": "Self Funded",
+  "desc": "When the patient pays privately, how the Medicare rebate is claimed, and getting consent before the day.",
+  "len": "0:54",
+  "script": [
+   "Self funded. These cases are pretty self-explanatory. The patient either doesn't have private health insurance, doesn't want to use it, or their procedure isn't covered by their fund. So they pay their fees privately. The fee works like a gap payment. It can be any amount, as long as the patient has given informed financial consent.",
+   "Sometimes you can claim the Medicare rebate on the patient's behalf. Other times, you'll need to receipt the patient so they can claim it themselves. It's something to check beforehand. And because you're being paid directly by the patient, the same considerations apply.",
+   "So make sure your fee is agreed and consented before the day. Not sure what the patient has agreed to, or need to undertake preoperative informed financial consent? MySurgAssist can do that for you."
+  ]
+ },
+ {
+  "slug": "precollection",
+  "title": "Precollection",
+  "desc": "When the rooms collect your fee before surgery, and why transparency matters when your provider number is on the receipt.",
+  "len": "0:39",
+  "script": [
+   "Precollection. This is when the surgeon's rooms collect your fee from the patient before the day of surgery, and pass it on to you. While it's theoretically safer, it does rely on prompt payment from the surgical rooms, who often need a receipt or tax invoice from you as well.",
+   "And there needs to be proper transparency about the fee that was pre-collected, as your provider number will often be on the invoice and receipt given to the patient. Not sure if your fee's been collected? MySurgAssist can follow it up for you."
+  ]
+ },
+ {
+  "slug": "bulk-billing",
+  "title": "Bulk Billing",
+  "desc": "Medicare at 75% of the MBS fee, and why it is rarely viable on its own.",
+  "len": "0:37",
+  "script": [
+   "Bulk billing. This is when Medicare is invoiced directly for your service, and the patient isn't charged a gap. For an in-hospital procedure, Medicare pays 75% of the MBS fee. On its own, that's rarely financially viable for any given procedure. So bulk billing is usually done alongside something else, like a precollection or an hourly rate.",
+   "Not sure how a list is being billed? MySurgAssist can find out for you."
+  ]
+ },
+ {
+  "slug": "hourly-rates",
+  "title": "Hourly Rates",
+  "desc": "Which hours get paid, who gets invoiced, predicted versus actual time, item numbers on top, and the top up structure.",
+  "len": "1:04",
+  "script": [
+   "Hourly rates. Seemingly simple, but in surgical assisting they come with their own quirks. Some practices pay from the moment you arrive at the hospital to the moment you leave. Others count only the surgical time. Sometimes you invoice the patient, sometimes the surgeon.",
+   "Some are based on the predicted surgical time, not the actual time. So if a case runs shorter than expected, it's a bonus. If it runs longer, unfortunately you may well just have to cop that. Sometimes you're paid the hourly rate and are still free to claim any item numbers from the list on top.",
+   "And some surgeons use a top up structure. You bill every item number from the list as usual, to the funds, Medicare, WorkCover and so on. Then you invoice the rooms to top you up to a set hourly rate. Most of this is sorted with clear communication and expectations.",
+   "So always clarify these things first. Or let MySurgAssist do it for you."
+  ]
+ },
+ {
+  "slug": "public-private",
+  "title": "Public in Private",
+  "desc": "Surgery Connect and similar programs: no cost to the patient, invoicing the hospital, typical rates, and the paperwork first.",
+  "len": "1:01",
+  "script": [
+   "Public patients in private hospitals. To help clear public waiting lists, state health departments pay private hospitals to operate on public patients. Queensland has run this since 2008 through its Surgery Connect program, and New South Wales leaned on it heavily during COVID.",
+   "The patient doesn't pay anything, and nothing goes to their health fund or to Medicare. Instead, you invoice the hospital directly. The rate depends on the arrangement. In Queensland, Surgery Connect pays around 150% of the DVA rate. At some Sydney private hospitals, it's 100% or even 150% of the MBS fee.",
+   "There's usually paperwork first, like a contract between yourself and the hospital, and vendor forms that need to be completed before you can invoice at all. It's something you can let MySurgAssist handle for you."
+  ]
+ }
+]

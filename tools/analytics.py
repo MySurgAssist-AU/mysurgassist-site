@@ -24,6 +24,7 @@ SKIP = {
     "home/index.html",
     "myvirtualsurgery/index.html",
     "news/index.html",
+    "resources/billing-explained/index.html",
 }
 
 START = "<!-- analytics: cloudflare -->"
